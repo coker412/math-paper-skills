@@ -2,23 +2,44 @@
 
 [简体中文](README.md) | **English** · [Install](#installation) · [Revision examples](math-paper-writing/references/profile-applications.md)
 
-**Help AI write mathematics that readers can follow and check line by line.**
+**A mathematical paper has to meet basic standards. Writing it well takes further judgment.**
 
-Give an AI a correct proof and it can still produce a paper that's hard to read. The abstract lists proof steps, yet the introduction never explains why previous results fall short. Two pages of preliminaries leave readers guessing which definitions to remember. They can verify every equation and still struggle to explain what the key construction accomplished.
+A small edit can make a theorem claim more than the proof establishes. Even when every hypothesis survives, a reader may follow the proof line by line and still miss the point of its key construction. These problems call for different kinds of review.
 
-`math-paper-writing` addresses these problems in a first draft from proof notes or a revision of just the passage you select. You can start without personal writing samples.
+`math-paper-writing` can draft a paper from theorem statements and proof notes or review and revise a passage you select. The following standards apply from the first draft, even without a personal writing sample.
 
-## What it helps with
+## 1. Basic standards for mathematical papers
 
-| Common problem in AI drafts | What the writing skill does |
+### What to check against the mathematics
+
+| Item | Requirements |
 | --- | --- |
-| Long abstract, thin introduction | Give the question, conditions and main answer in the abstract. Develop the background, prior results, significance and section guide independently in the introduction, drawing on existing project research. |
-| Detailed calculations obscure the argument | Explain the purpose of the key construction where readers need it. Show what the step yields and where it will be used. |
-| Extra explanation makes the paper harder to read | Put one-use definitions near their application. Check the hypotheses and cite known results directly, saving space for reasoning the reader needs to reconstruct. |
-| A short proof has six sections and every lemma has a name | Divide the paper around distinct arguments, keep short proofs continuous and refer to statements by number by default. |
-| Defensive prose, followed by edits that strip away hypotheses | Remove empty disclaimers while preserving assumptions, quantifiers, counterexamples and proof gaps. |
+| Definitions and notation | Define nonstandard objects before use. Keep symbols, domains and normalizations consistent. State which parameters a constant may depend on. |
+| Theorems and propositions | Give the hypotheses, quantifiers, parameter ranges and exceptions. Distinguish existence from uniqueness and necessity from sufficiency. Match the strength of claims across the abstract, prose and formulas. |
+| Proofs | Justify key inferences and check boundary cases and implicit assumptions. Identify gaps and the conclusions they affect. Distinguish conjectures, heuristics and numerical evidence from proved results. |
+| Citations and attribution | Identify prior results and the paper's contribution. When a cited theorem supplies a proof step, check the original hypotheses and conventions and explain why it applies there. Support references and claims of priority or optimality with evidence. |
+| Typesetting and delivery | Follow the venue's requirements and the author's conventions. After LaTeX changes, check equation numbers, cross-references, bibliography and affected pages. Check bilingual versions for mathematical agreement. |
 
-The goal is to **reduce avoidable cognitive load**. A sentence that explains the point of the next ten lines of algebra earns its place. A page of background that makes readers hunt for the argument can go. Let the mathematics and the intended audience determine how much detail to include.
+Suppose the draft says “For every $T>0$ there is a constant $C_T$ for which the estimate holds.” Changing this to “There is a constant $C$ for which the estimate holds for every $T>0$” requires one constant to work for all $T$. **That edit needs a mathematical justification.**
+
+[Mathematical checks](math-paper-writing/references/mathematical-integrity.md) · [Delivery checks](math-paper-writing/references/delivery-checks.md)
+
+### What each part of a paper should do
+
+These defaults apply to full research papers, subject to author and venue conventions.
+
+- **Abstract.** Identify the objects, precise question, essential conditions and main answer concisely. Proof steps generally belong in the body.
+- **Introduction.** Explain how the question arose, why it matters, what earlier results establish and what the paper adds. For a long paper, locate the major arguments in a guide to the sections.
+- **Body.** Organize sections around distinct arguments. Follow the paper's numbering scheme without automatically naming every theorem, proposition and lemma. Keep short proofs continuous and divide long proofs where each part has a distinct purpose.
+- **References.** Cover the key developments and relevant applications. The skill defaults to at least ten distinct, substantively relevant works across a full research paper. Continue searching if important developments are missing. Short notes and topics with genuinely sparse literature may need fewer.
+
+## 2. What makes the paper easier to read?
+
+Length, formula counts and individual scores capture little of the judgment involved. We ask a reader-centered question. **After closing the paper, can you explain the problem, the key construction and why it works?**
+
+Someone familiar with generating functions may understand a product formula at sight. A newcomer may need just one sentence explaining which choice each factor represents. [These paired passages](math-paper-writing/references/profile-applications.md) keep the same mathematics and change when the explanation appears.
+
+To reduce avoidable cognitive load, put the motivation where readers need it. Cite a known result directly once its applicability is clear. Let the reasoning your audience would otherwise have to reconstruct guide how much to explain.
 
 ## What you can use
 
