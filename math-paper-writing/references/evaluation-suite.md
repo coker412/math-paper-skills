@@ -2,8 +2,6 @@
 
 Use this suite when maintaining or release-testing the skill. It tests decisions and invariants, not whether the output contains preferred headings or exact wording.
 
-The current maintainer dry-run is recorded in [evaluation-baseline.md](evaluation-baseline.md). Read it to compare a future revision or to see which validation claims remain non-independent.
-
 ## Test protocol
 
 Run each case in a fresh context with the skill and only the fixture named by the case. Use an independent evaluator when available and authorized. Keep generated artifacts outside live paper directories unless the test explicitly uses a disposable copy.

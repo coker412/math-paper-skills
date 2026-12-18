@@ -2,7 +2,7 @@
 
 研读日期：2026-10-30。用途：帮助解释数学概念、证明构造与证明阅读；作为现有学习稿方法的参考，不另设交付流程。目录：Pólya 的启发法、格式塔的结构理解、Schoenfeld 的监控、Skemp 的理解区分、概念意象、证明理解与自我解释、综合教学示例、阅读范围。
 
-本轮是专题选读，不是已经系统掌握教育学。下文分别标记原著观点、研究发现与面向本工作区的教学推论。经典理论不能直接证明一种 PDF 设计有效；本科短证明上的干预结果，也不能直接推广为研究论文长期自学的效果。对研究者的实际效果尚未检验。
+下文区分原著观点、研究发现与教学建议。经典理论不能直接证明一种 PDF 设计有效；本科短证明上的干预结果，也不能直接推广为研究论文长期自学的效果。对研究者的实际效果尚未检验。
 
 ## Pólya：把选择解法的理由教出来
 
@@ -68,7 +68,7 @@
 
 ## 一个综合示例：为何要构造这个辅助向量
 
-下面以实向量空间中的 Cauchy–Schwarz 不等式演示教学设计，前置知识是欧氏内积与范数。它是标准数学的教学重构，不是新研究结果；本次展开仅自查，未独立验证，按工作区层级属于 `proof-draft`。下面的教学效果也未经过读者检验。
+下面以实向量空间中的 Cauchy–Schwarz 不等式演示教学设计，前置知识是欧氏内积与范数。它是标准数学的教学重构，不是新研究结果；本次展开仅自查，未独立验证。下面的教学效果也未经过读者检验。
 
 目标：对任意 x,y∈ℝⁿ，说明 ⟨x,y⟩² ≤ ‖x‖²‖y‖²。
 
@@ -109,7 +109,7 @@
 - **G1 — Max Wertheimer, Gestalt Theory。** 1924 年演讲，1925 年发表，所见英译注明出自 Ellis 1938 年文集。读译文开头关于整体、部分与数学公式的讨论。[演讲译文转载](https://www.gestalttherapyblog.com/blog/wertheimers-address-to-the-kant-society)。转载渠道非原出版社，未逐字核对德文。
 - **G2 — Michael Wertheimer, A Contemporary Perspective on the Psychology of Productive Thinking（1996）。** 会议报告，ERIC ED406635。读 PDF 第 7–12 页的问题例子和结构重组阐释；属于后续理论阐释，不是 Max 的原书或受控教学效果试验。[报告](https://files.eric.ed.gov/fulltext/ED406635.pdf)。
 - **S1 — Alan H. Schoenfeld, Learning to Think Mathematically: Problem Solving, Metacognition, and Sense-Making in Mathematics（1992）。** 原收录书页 334–370；本轮使用 102 页排版稿，读框架导言、PDF 第 37 页的历史讨论、第 51–55 页启发策略部分，并核对监控与调节部分的主题与限定。[大学托管全文](https://jwilson.coe.uga.edu/EMAT7050/Schoenfeld_MathThinking.pdf)。未通读全部 102 页。
-- **K1 — Richard R. Skemp, Relational Understanding and Instrumental Understanding（1976）。** Mathematics Teaching 77, 20–26。实际查看原刊扫描页 20、23、24，重点是两类理解及相应权衡。[ATM 原刊扫描](https://www.atm.org.uk/write/MediaUploads/Resources/Richard_Skemp.pdf)。理论论述，不作为本工作区的干预实验。
+- **K1 — Richard R. Skemp, Relational Understanding and Instrumental Understanding（1976）。** Mathematics Teaching 77, 20–26。实际查看原刊扫描页 20、23、24，重点是两类理解及相应权衡。[ATM 原刊扫描](https://www.atm.org.uk/write/MediaUploads/Resources/Richard_Skemp.pdf)。此处引用的是理论论述。
 - **C1 — David Tall & Shlomo Vinner, Concept Image and Concept Definition in Mathematics with Particular Reference to Limits and Continuity（1981）。** Educational Studies in Mathematics 12, 151–169，DOI 10.1007/BF00305619。读机构存档 PDF 第 2–5 页的概念区分、函数与极限例子。[Warwick 存档](https://wrap.warwick.ac.uk/id/eprint/507/1/WRAP_Tall_dot1981a-concept-image.pdf)。其余实证章节尚未逐项评估。
 - **U1 — Juan Pablo Mejía-Ramos 等, An Assessment Model for Proof Comprehension in Undergraduate Mathematics（2012）。** Educational Studies in Mathematics 79, 3–18。读作者稿 §3 模型来源、§4 各维度与提问示例、§5 讨论的相关段落。[31 页作者稿](https://sites.math.rutgers.edu/~jpmejia/files/Mejia%20et%20al%20(2012).pdf)。理论评估模型，不是本 PDF 设计的效果验证。
 - **U2 — Mark Hodds, Lara Alcock & Matthew Inglis, Self-Explanation Training Improves Proof Comprehension（2014）。** Journal for Research in Mathematics Education 45(1), 62–101，DOI 10.5951/jresematheduc.45.1.0062。读作者上传全文的理论背景、实验一方法、实验二样本、实验三程序与结果、教学含义；另读配套讲师说明和学生册。未复算数据或完成系统证据综述。[作者上传全文](https://www.researchgate.net/publication/259749679_Self-Explanation_Training_Improves_Proof_Comprehension)、[作者所在机构的配套材料](https://www.lboro.ac.uk/departments/maths-education/research/mathematical-cognition/self-ex-training/)。
