@@ -1,6 +1,6 @@
 # Math Paper Skills
 
-[简体中文](README.md) | **English** · [Install](#installation) · [Revision examples](math-paper-writing/references/profile-applications.md)
+[简体中文](README.md) | **English** · [Install](#installation) · [Abstract comparison](#abstract-comparison)
 
 **A mathematical paper has to meet basic standards. Writing it well takes further judgment.**
 
@@ -37,9 +37,19 @@ These defaults apply to full research papers, subject to author and venue conven
 
 Length, formula counts and individual scores capture little of the judgment involved. We ask a reader-centered question. **After closing the paper, can you explain the problem, the key construction and why it works?**
 
-Someone familiar with generating functions may understand a product formula at sight. A newcomer may need just one sentence explaining which choice each factor represents. [These paired passages](math-paper-writing/references/profile-applications.md) keep the same mathematics and change when the explanation appears.
-
 To reduce avoidable cognitive load, put the motivation where readers need it. Cite a known result directly once its applicability is clear. Let the reasoning your audience would otherwise have to reconstruct guide how much to explain.
+
+### Abstract comparison
+
+Both abstracts were drafted independently in Chinese by the same model from the same mathematical notes. The English translations follow.
+
+**Without the skill**
+
+> Given two strings of length $n$, pair the occurrences of each character in the two strings from left to right. Specifically, scan both strings, number the occurrences of each character in order, and map each position in the first string to the position in the second string with the same character and occurrence number. We prove that if each character has the same multiplicity in both strings, then even with repeated characters the minimum number of adjacent swaps needed to transform one string into the other is exactly the inversion count of this permutation. If the multiplicities differ, no sequence of adjacent swaps can transform one string into the other. The proof relies on two observations. Each adjacent swap changes the relative order of only one pair of labels, and uncrossing matched occurrences of the same character cannot increase the inversion count. Sorting by target position attains the lower bound given by the inversion count. The appendix gives an $O(n\log n)$ counting algorithm based on merge sort.
+
+**With `math-paper-writing`**
+
+> Two strings of length $n$ can be transformed into one another by adjacent swaps if and only if each character occurs equally often in both strings. For such strings, match the $k$th occurrence of each character in the first string to its $k$th occurrence in the second. Reading the first string from left to right and listing the corresponding positions in the second gives a permutation. We prove that even with repeated characters, the minimum number of adjacent swaps required is exactly the inversion count of this permutation. A merge-based algorithm computes this count in $O(n\log n)$ time.
 
 ## What you can use
 
