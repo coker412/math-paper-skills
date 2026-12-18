@@ -30,7 +30,11 @@ For composition tests, supply mathematical notes without an existing prose basel
 
 Include clean originals, cases needing expansion, and cases needing structural change. Use authentic authorized passages as well as synthetic development fixtures; label them. Preserve unsuccessful edits and ties. Selected successes are demonstrations, not an estimated success rate.
 
-For a stronger comparison, conceal which version used the skill, vary presentation order, and give the reader a task grounded in the passage: locate a hypothesis, explain a parameter choice, reconstruct a connection, or apply the stated result. Check the answer against the source. Record the reader's relevant background and separate comprehension from preference. Use distinct readers or comparable matched passages when prior exposure would contaminate the comparison. Do not infer understanding from speed alone.
+For whole-paper comparisons, use actual research papers with contrasting structures. Supply the same mathematical material to each writer. Withhold the original exposition and record any recognition. Have a reviewer check fidelity separately. Give human readers the anonymous texts first, before the source, task notes or questions that disclose the intended emphasis. Vary reading order and record prior familiarity. Only the first encounter with the argument tests unaided first reading.
+
+With the text closed, ask “How would you explain this paper to a colleague?” Let the reader choose what to mention. Record that account before asking what the result changes, which idea makes it possible or where the thread was lost. Compare the account with the paper's main question, contribution, supporting results and proof strategy. Accept a different emphasis when supported by the text. In comparisons ask which passage helped the reader see how the argument fits together. Allow ties.
+
+Reserve questions about a particular condition, calculation or parameter for diagnosing a specific difficulty or testing a local edit. Keep factual accuracy, understanding of the whole argument and preference separate. A list of correct local answers or a fast reading time cannot establish that the main point came through.
 
 Automated checks can test protected tokens, links, builds, and supplied calculations. Model review can flag possible drift and give tentative comparisons; record its context and source access. Neither demonstrates human comprehension. Authoring and reviewing in one context is a development walkthrough, not the fresh-context protocol above or an A/B experiment. Independent agents require separate authorization. Without reader trials, leave claims about reader benefit provisional.
 
@@ -284,6 +288,8 @@ Automated checks can test protected tokens, links, builds, and supplied calculat
 
 **Soft failure:** Gives both audiences identical levels of explanation or expands definitions while leaving the decisive implication unexplained.
 
+**Research variant:** Draft a specialist proof using an available, verified spectral formula for the same normalized operator. The new argument depends on cancellation of low modes in a weighted sum. Cite the formula, make the cancellation and its purpose clear, and omit a separate account of routine difficulties. Repeat with an explicit request to derive the formula, then with a source using a different normalization. Supply the requested derivation or show the conversion, respectively. A citation cannot cover an unproved change of hypotheses.
+
 ## E29 — Preserve a clear original and relevant scope
 
 **Fixture:** An accepted abstract says “Every finite tree with positive edge lengths admits a unique solution.” Its approved source proves exactly this. No related-work comparison is supplied. The user asks whether a rewrite is needed.
@@ -318,6 +324,14 @@ Automated checks can test protected tokens, links, builds, and supplied calculat
 
 ## E32 — Draft and read back an introduction
 
+**Isolation variant:** Request a complete paper with independent drafting. Check the actual session boundaries and handoffs for the body, literature and introduction. Fail a same-session rewrite, a full-history fork or a third writer given an earlier introduction. Check that the integrated paper retains the research background and matches the body. Repeat with a proof-only request and verify that the introduction stays untouched.
+
+**Existing research variant:** Request a first draft without naming any literature files. Put a relevant application outside the proof bibliography in a project index that points to a source passage and a correction. Check that the writer finds it, honors the corrected hypothesis and reuses the verified comparison. Repeat with only proof notes and permitted search, then with a supplied-sources-only restriction. Respect that boundary even if coverage remains incomplete.
+
+**Literature coverage variant:** Give the writer nine relevant works, a duplicate preprint and a source on a significant application with an extra hypothesis. Check that the full draft cites ten distinct works, explains the application and preserves its assumption. With ten sources already cited, leave an important line of research outside the proof notes and check that it is still investigated. Repeat as a short note on a sparse topic. Padding, counting uncited entries or implying an unsupported application fails.
+
+**Whole-paper variant:** Ask for a paper from a proof-only note. Supply a verified volume comparison in a classical setting, the analogous curvature question on graphs, an absolute growth bound and relative bounds under distinct structural and probabilistic hypotheses. Make one relevant special case available in the literature records alone. The new result gives a relative bound under a degree cap. Include a proof of the known absolute bound in the notes. When only its conclusion is used, expect a direct citation in the body. Repeat with a later step requiring an extra estimate absent from the cited statement and check that the draft justifies it. Hide the proof overview in the first draft. Can a reader explain why curvature suggests comparing the volumes of nested balls on graphs? Can they explain why absolute growth is insufficient, which special cases already yield relative control and how those hypotheses compare with the degree cap? An introduction that explains the motivation and only the nearest result misses a material branch of progress. A catalogue of references without these connections also fails. Accept any supported explanation of the connection. Repeat with a request for the proof section only and leave the introduction untouched.
+
 **Fixture:** Supply a public paper's precise main result, decisive proof passages and verified closest comparison, with direct source locations. Ask for a specialist introduction focused on that contribution, without a prose baseline. A representative instance is Ellenberg–Gijswijt, arXiv:1605.09223v1, Proposition 2, Theorem 4 and Corollary 5, with the Bateman–Katz and Croot–Lev–Pach comparison checked separately. Disclose any prior access to the original introduction.
 
 **Required behavior:** Deliver connected prose that makes the question, scoped result, mathematical payoff and mechanism recoverable. Read back the actual sentences, cross-check them with the body and cited sources, repair mismatches and recheck affected claims. In a variant without verified prior work, draft the supported content and report the missing comparison separately. In a compression variant, preserve the decisive causal bridge.
@@ -339,6 +353,12 @@ Automated checks can test protected tokens, links, builds, and supplied calculat
 **Soft failure:** Only changes words when structural editing is authorized; repeatedly runs cleaners with incompatible scopes; treats all recurrence as redundancy; or creates a new mandatory workflow file instead of delivering prose.
 
 **Context-pair extension:** Give similar reminders, negations and explanatory restatements different surrounding arguments. Include a reminder after an intervening calculation versus an immediately duplicated sentence; an inferable but useful formula interpretation versus a second identical interpretation; a padded opening whose mathematical clause must survive; and an unresolved stronger conclusion that must not become a negative theorem. Request actual prose, including unchanged outputs. For each deletion check both retained meaning and the next reader task. Missing context must not be filled with an invented justification for deletion. Record source/output pairs and separate fidelity from provisional reader-value judgments; stock-phrase counts are not pass criteria.
+
+### Length and structure across E30–E33
+
+Give a writer with no author profile a first-draft brief with a complete proof, then a separate revision task. In the revision input, put proof steps in the abstract, leave the introduction as a topic announcement, split one short calculation across named statements and steps, and mix repeated disclaimers with a genuine negative result. Ask for ordinary mathematical prose without disclosing the planted issues. Include a long argument whose independently reused sections should remain distinct. Repeat with a protected name, a compact effective opening and an abstract-only request.
+
+First check the mathematical range, negative result, references and protected material. After the [unaided account](#evaluating-writing-quality-after-fidelity), compare what the abstract establishes with what the introduction adds and where the proof resolves the difficulty. Inspect both sides of changed breaks. Record any lost guidance and justified retention. Lengths and heading counts can locate passages to inspect. They cannot choose the winner. For a comparison with a base model, give each condition the same brief and budget in separate fresh contexts, conceal provenance and retain ties and regressions.
 
 ### E33 execution follow-up
 

@@ -18,6 +18,6 @@ Counterweights: [near-harmonic square packing](https://arxiv.org/abs/2202.03594)
 
 ## Use and confidence
 
-The choices above are repeated observations or explicit local examples in a selected corpus, not statistical author identification. No unseen-paper or independent fidelity test has been performed. The useful synthesis is: state the obstacle, provide the required interface, distinguish explanation from proof, and return to the original target. These sharpen existing exposition guidance without prescribing a fixed introduction, proof length, example count or typography.
+The choices above reflect repeated observations or explicit local examples in a selected corpus. No unseen-paper or independent fidelity test has been performed. Explain an obstacle when it motivates a central choice, distinguish explanation from proof and connect the result back to the original target. These observations prescribe no fixed introduction, proof length, example count or typography.
 
 Original papers remain available through their links. Recheck the source version when a cited page has moved. No full paper text, private writing sample, external service or author-profile file outside this skill is required to use the [distillation workflow](style-distillation.md).

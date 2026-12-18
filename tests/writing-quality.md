@@ -922,3 +922,120 @@ Both actually received every supplied nonblank instruction line, with no instruc
 The source and rubric were fixed before the two runs; raw local artifacts live under `release/tests/paper/writing/coverage-cost/example-ablation/` outside the repository. `evaluation.json` records exact trace/output hashes and all case judgments. All attempts are retained.
 
 **Decision:** keep the runtime reader unchanged, including rule-bearing examples and original illustrations available on demand. No additional mandatory guidance is supported by this null result. The explicit context makes these tasks easier than a real manuscript: this does not establish equivalence, long-paper quality, Chinese performance, or that examples never matter. Twelve cases inside each run are not twelve independent trials.
+
+## E30–E33 development exercise on length and organization (2026-12-17)
+
+No style sample or reader feedback is part of the input. These short synthetic exercises use elementary mathematics. The maintainer saw both the diagnosis and earlier tests. They are editing examples, not measurements of a base model or an independent comparison.
+
+### Composition input
+
+Write a short English research note with an abstract, introduction, theorem and proof for algebraists. On a cycle of length n ≥ 3, real values x₁,…,xₙ at vertices have prescribed sums bᵢ on the edges from i to i+1, with xₙ₊₁=x₁. Determine solvability and all freedom in recovery. Each substitution reverses the sign of the initial value. After one circuit its coefficient is (−1)ⁿ and the remaining term is the alternating sum ending in +bₙ. A zero alternating sum is necessary and sufficient for even n. For odd n the starting value is determined. No historical or priority claims.
+
+### First attempt before editing the guidance
+
+> **Recovering vertex values from edge sums**
+>
+> **Abstract.** Real vertex values on a cycle are uniquely determined by arbitrary edge sums when the length is odd. For even length, the sums must have zero alternating sum, in which case there is a one-parameter family of solutions.
+>
+> **Introduction.** Starting from one vertex of a cycle, we can recover the next value by subtracting the current value from the sum on the intervening edge. The question is whether the last edge returns us to the initial value. Each subtraction reverses the sign of the initial value, so the answer depends on the parity of the length.
+>
+> **Theorem 1.** Let n ≥ 3 and b₁,…,bₙ be real numbers, with n an integer. The system xᵢ + xᵢ₊₁ = bᵢ (1 ≤ i ≤ n, xₙ₊₁ = x₁) has a unique real solution for odd n. For even n it is solvable precisely when ∑ᵢ₌₁ⁿ (−1)ⁿ⁻ⁱ bᵢ = 0, and x₁ can then be chosen freely.
+>
+> **Proof.** Iterating xᵢ₊₁ = bᵢ − xᵢ gives xₙ₊₁ = (−1)ⁿ x₁ + ∑ᵢ₌₁ⁿ (−1)ⁿ⁻ⁱ bᵢ. Equating this to x₁ determines x₁ for odd n and gives exactly the stated condition for even n. Each choice satisfying the equation fixes the remaining entries by the recurrence.
+
+### Structural revision input
+
+Edit the whole note below for analysts. All headings are editable. Retain the endpoint example and its conclusion.
+
+> **A bound for powers**
+>
+> **Abstract.** On the closed unit interval we consider xⁿ(1−x) for integers n ≥ 1. Our aim is to study uniform convergence. We first differentiate on the interior, factor out xⁿ⁻¹, find the unique interior maximum at n/(n+1), check both endpoints and substitute back. We obtain an upper bound of 1/(n+1) for the supremum, giving uniform convergence to zero. This does not purport to be an estimate for general products. We also consider what happens without the factor 1−x.
+>
+> **Introduction.** In this note we give the following estimate.
+>
+> **1. Setup.** Let fₙ(x) = xⁿ(1−x) on [0,1] for integers n ≥ 1.
+>
+> **2. Estimate. Theorem 1 (Uniform bound).** The maximum of fₙ is at most 1/(n+1). Hence fₙ converges uniformly to zero.
+>
+> **3. Proof. Step 1 (Derivative).** On (0,1), fₙ′(x) = xⁿ⁻¹(n−(n+1)x).
+>
+> **Step 2 (Maximum).** The derivative changes sign from positive to negative at n/(n+1). Both endpoints give zero. The maximum is (n/(n+1))ⁿ/(n+1) ≤ 1/(n+1).
+>
+> **4. Remark 1 (Scope).** No conclusion is claimed for other factors. Without the factor 1−x the powers do not converge uniformly to zero on [0,1], since their value at 1 is always 1.
+
+### Composition revisited
+
+> **Recovering vertex values from edge sums**
+>
+> **Abstract.** Real vertex values on a cycle are uniquely determined by arbitrary edge sums when the length is odd. For even length, the sums must have zero alternating sum, in which case there is a one-parameter family of solutions.
+>
+> **Introduction.** If the sum on each edge of a path is known, choosing the value at one end determines all the others by successive subtraction. On a cycle the last subtraction brings us back to the starting vertex. Must we choose a particular starting value to recover it, and can we always do so? Each subtraction reverses the sign of the starting value. After one circuit we can therefore solve for it on an odd cycle, whereas on an even cycle it cancels and leaves a condition on the edge sums.
+>
+> **Theorem 1.** Let n ≥ 3 be an integer and b₁,…,bₙ real numbers. The system xᵢ + xᵢ₊₁ = bᵢ (1 ≤ i ≤ n, xₙ₊₁ = x₁) has a unique real solution for odd n. For even n it is solvable precisely when ∑ᵢ₌₁ⁿ (−1)ⁿ⁻ⁱ bᵢ = 0, and x₁ can then be chosen freely.
+>
+> **Proof.** Starting at x₁, iterate xᵢ₊₁ = bᵢ − xᵢ. The condition xₙ₊₁ = x₁ becomes
+>
+> (1 − (−1)ⁿ)x₁ = ∑ᵢ₌₁ⁿ (−1)ⁿ⁻ⁱ bᵢ.
+>
+> The coefficient on the left is 2 for odd n and 0 for even n. Each admissible choice of x₁ determines all the remaining entries by the recurrence.
+
+### Structural revision output
+
+> **A bound for powers**
+>
+> **Abstract.** On [0,1] the functions xⁿ(1−x) converge uniformly to zero, with maximum at most 1/(n+1) for every integer n ≥ 1.
+>
+> **Introduction.** The powers xⁿ cannot converge uniformly to zero on [0,1], since they equal 1 at the right endpoint. Multiplication by 1−x forces the product to vanish there. What happens just to the left of 1? The maximum moves towards the endpoint as n grows, but at the maximizing point the factor 1−x has already fallen to 1/(n+1).
+>
+> **Theorem 1.** For every integer n ≥ 1, the maximum of fₙ(x) = xⁿ(1−x) on [0,1] is at most 1/(n+1). Hence fₙ converges uniformly to zero.
+>
+> **Proof.** On (0,1), fₙ′(x) = xⁿ⁻¹(n−(n+1)x) changes sign from positive to negative at n/(n+1). Both endpoint values are zero. Thus 0 ≤ fₙ(x) ≤ (n/(n+1))ⁿ/(n+1) ≤ 1/(n+1) throughout [0,1].
+
+### Scope and retention controls
+
+- Abstract-only revision of the powers input returns just the revised abstract above. The original eight-word introduction and every heading remain outside that edit.
+- With the heading “Theorem 1 (Uniform bound)” protected, retain it verbatim before the revised statement. If the whole statement is protected, retain the setup defining fₙ before it as well.
+- For an accepted abstract “Every finite tree with positive edge lengths admits a unique solution.” retain that sentence exactly. An abstract saying just “Every finite tree admits a unique solution.” on the same evidence needs the missing positivity assumption.
+- In a note where an estimate depends on T and the author asks what it establishes, keep “The estimate gives uniform convergence on each fixed interval [0,T]. Its dependence on T leaves uniform convergence on the half-line undecided.” If the notes additionally supply uₙ(t)=min(t/n,1) as a counterexample, write “For uₙ(t)=min(t/n,1), the supremum on [0,T] is at most T/n, while uₙ(n)=1. Thus uniform convergence on every fixed finite interval need not extend to the half-line.”
+
+### Editorial assessment
+
+The cycle drafts agree on the free starting value and the odd and even cases. The revised display makes the two coefficients explicit. The longer opening now answers both questions by contrasting a path with a cycle, but the first version already exposes the sign reversal. I would keep the shorter opening for algebraists and use the revised display. The abstract is unchanged. No overall preference for a longer introduction follows.
+
+In the powers example the obstruction at 1 survives, the hypothetical objection about general factors disappears, and the introduction explains why the maximum near 1 matters. The theorem and proof can now be read together without crossing several headings. The numerical bound, endpoint check and sign change are preserved. This was a deliberately poor input. An editor repairing it does not establish how often an unprompted writer would make these mistakes.
+
+To repeat the comparison, give writers only the composition input or only the structural revision input. Use a fresh session per input and condition. Withhold the examples, this assessment and the other outputs. Compare the base model, the previous skill and the revised skill under the same model and budget. Shuffle the outputs before asking readers to recover the compatibility condition or explain the role of the endpoint. Record mathematical errors separately from preference, including ties.
+
+## Independent writing and reading exercise (2026-12-17)
+
+**Design.** Three fresh gpt-6.1-sol writers each received the same two English tasks in order, with an 1800-word combined ceiling and no style sample. One used no skill, one used d159b9b and one used a trial version (entrypoint b2f0a4c4c5d3, exposition 4ebf235d0635, SHA256 prefixes). Both skill writers used the original anti-defensive-writing and Humanizer instructions (287e3d05aeab and 0612f1dfb167). Two fresh readers of the same model saw only the brief and anonymous texts, in reverse orders with the unaided version always in the middle. They checked the mathematics before discussing preferences. One execution per condition, two short synthetic tasks, no human readers. The full raw files are local development records. The passages here are selections.
+
+**Composition.** Given the positive/negative part argument for a finite stochastic matrix P, write a note on its optimal one-step total variation factor δ(P), row overlap, iteration, stationary-law stability under row perturbations and two examples. All writers recovered the optimal factor and handled any stationary law of the perturbed matrix Q. Both readers slightly preferred the old skill's organization. Its general estimate included iteration. A second theorem began “Suppose δ(P)<1.” The trial grouped iteration, convergence and perturbation in one dense corollary. Its introduction did well at posing the problem of mixtures, but then repeated the list of consequences in the abstract. The unaided version made the perturbation theorem easy to find and checked the examples carefully. Its malformed inline math delimiters interfered with reading.
+
+**Revision.** A short note on endpoint concentration had a proof itinerary in the abstract, six numbered sections, repeated disclaimers and one protected proposition heading. All writers retained the heading and the order of limits, removed the generic disclaimers and kept the counterexample. One reader leaned toward the old skill, the other judged the organization essentially tied. The unaided writer also repaired the fragmentation.
+
+**Follow-up.** The returning trial writer used revised guidance (exposition 1bd6931ca8d9) without seeing the reviews. Both returning readers preferred the new grouping and the replacement of “Both conclusions use the same contraction factor” with an actual explanation:
+
+> For stationary laws of two different matrices, inserting one intermediate law separates the discrepancy into a contracted distance and a row perturbation. When the contraction factor is below one, the first term can be absorbed, giving a stability bound.
+
+The writer now put iteration with the unrestricted estimate and began the corollary with the strict contraction hypothesis. The new abstract said “requires positive overlap”, losing the converse previously conveyed by “characterizes”. In the endpoint note, displaying the precise criterion in the abstract made it self-contained but repeated the next proposition. One reader preferred the shorter prior version, the other tied them. A returning writer also composed a new note on distance to the commutant of a real diagonal matrix. It kept the universal projection formula separate from the estimate requiring a positive gap, included the scalar case and preserved the counterexample for repeated entries. Its reader found some repetition in the introduction.
+
+**Final targeted rerun.** With the final abstract guidance (exposition b5630ce6cab6), the same writer returned these two abstracts:
+
+> Abstract. For a stochastic matrix on a finite state space, the greatest total variation distance between its rows is the optimal uniform contraction factor for one step. A factor below one gives a unique stationary law, geometric convergence, and a bound for stationary-law perturbations in terms of row perturbations. Strict contraction occurs exactly when every pair of rows has positive overlap; a column positive in every row is unnecessary. Convergence can also occur when the optimal one-step factor is one.
+
+> Abstract. Let \(f_n\) be continuous nonnegative functions on \([0,1]\) converging uniformly to zero on every \([a,1]\), where \(0<a<1\). Their full integrals tend to zero if and only if the limit superior as \(n\to\infty\) of the integral over \([0,a]\) tends to zero as \(a\downarrow0\). Convergence away from zero alone allows the full integral to remain constant.
+
+The first restores the equivalence. The second keeps the order of limits in words, leaving the display to the proposition. This is a targeted repair in a returning session. It does not establish superiority over the earlier skill or the unaided writer. The final wording was not tested in another fresh three-way trial.
+
+## E28 research variant — selecting proof detail
+
+Same-context editorial check. A long draft for specialists derived the known spectral bottom by orienting the tree and testing on successive generations. The application only uses the value. Replace that derivation and its announcement with the following sentence.
+
+> For simple random walk on the infinite \(d\)-regular tree, \(d\ge3\), the spectral bottom of \(I-P\) is \(1-2\sqrt{d-1}/d\) (see [Hua and Yadin, §1.2](https://arxiv.org/pdf/2007.13157#page=4)).
+
+Keep the parent count and the restriction to the Dirichlet domain in the subsequent norm estimate. The eigenvalue equation is available only there. In the common estimate retain the reason for the weights and the calculation that proves cancellation.
+
+> The gap weights cancel the components of \(au_i\) in the first \(k\) eigendirections. Indeed, with \(g_i=\lambda_{k+1}-\lambda_i\) and \(b_{ij}=\langle au_i,u_j\rangle=b_{ji}\) for a real multiplier, the low-mode terms in the difference of the two sides are \(-g_i g_j(\lambda_j-\lambda_i)b_{ij}^2\). They cancel in pairs under \(i\leftrightarrow j\).
+
+If a source gives the bottom for the combinatorial Laplacian \(dI-dP\), divide that value by \(d\) on this regular tree. If a self-contained proof is requested, retain the orientation bound and the matching test functions. With \(b=d-1\), the inequality \(2xy\le\sqrt b\,x^2+y^2/\sqrt b\) applied from child to parent gives \(d\langle Pf,f\rangle\le2\sqrt b\|f\|^2\). On the descendants of one vertex through level \(L\), put \(f=b^{-\ell/2}\) at level \(\ell\) and zero elsewhere. Each level contributes one to the squared norm and each consecutive pair of levels contributes \(\sqrt b\) to the edge-product sum. Thus the Rayleigh quotient of \(I-P\) tends to the stated bottom.
