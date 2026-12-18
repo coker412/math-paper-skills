@@ -2,12 +2,47 @@
 
 [简体中文](README.md) | **English**
 
-Two AI skills for mathematical research: **understand a paper's proofs and explain your own mathematics clearly.**
+[Install](#installation) · [Usage](#usage) · [Revision examples](examples/04-selected-revisions.md) · [Readability tests](TESTING.md#readability)
+
+**After reading a proof, can you close the paper and explain what the author constructed, why they chose it, and how it solves the problem?**
+
+We use this question to assess first drafts from `math-paper-writing`. Start with a theorem and proof notes, even if you have no writing samples. The skill helps develop the research context, organize the paper and decide which steps deserve space. For a step you find hard to follow in someone else's paper, use `math-paper-study-guide`.
 
 | Skill | What it does | Entry point |
 | --- | --- | --- |
 | `math-paper-writing` | Draft, revise and review mathematical manuscripts; maintain bilingual consistency; distill reusable writing methods from papers | [Instructions](math-paper-writing/SKILL.md) |
 | `math-paper-study-guide` | Explain difficult proof steps, work through calculations at the reader's level, and produce a whole-paper study PDF with editable source | [Instructions](math-paper-study-guide/SKILL.md) |
+
+## From proof notes to a first draft
+
+```text
+Use $math-paper-writing to draft a paper from this theorem and proof notes.
+Write for graduate students in a neighboring field. Use the project's existing literature research.
+```
+
+**An example.** In a spectral estimate, readers may have to expand two weighted sums before they see why the weights were chosen. One sentence before the calculation tells the reader which terms to watch.
+
+> We choose the weights so that the contributions from the first k eigendirections cancel when we subtract the two expressions.
+
+One draft spent several paragraphs deriving a known formula for the bottom of the spectrum on a regular tree. Once the operator normalization is checked, a citation suffices. The next step does deserve a reminder that the eigenvalue equation holds only on the prescribed domain. [See the mathematical details](tests/writing-quality.md#e28-research-variant--selecting-proof-detail).
+
+### Five writing decisions
+
+1. **Protect the mathematics and respect paper conventions.** Keep hypotheses, quantifiers, domains, proof gaps and the author's established notation intact. State the question and answer in the abstract. Develop the history and significance in the introduction. Organize sections around the argument and use numbered statements without automatically naming every lemma.
+2. **Learn from published work and your own revisions.** The bundled [Writing DNA](math-paper-writing/assets/writing-dna-skill/SKILL.md) workflow comes with five author profiles covering 100 works. Study how Tao introduces a construction, or compare your drafts with your final versions to see what you consistently keep, cut or move forward.
+3. **Run three reviews with one request.** The writing skill handles mathematics and structure. When installed separately, [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) and [Humanizer](math-paper-writing/references/humanizer-interface.md) then review unnecessary defenses and formulaic prose, in that order. Check the mathematics again afterward. “For each fixed T” may be essential to the estimate.
+4. **Reduce what readers have to hold in mind.** Make the purpose of the key construction visible early. Introduce a one-use definition near its application. A lemma can lead straight into its proof. Let the argument determine length and ask which inference or backward search each explanation saves.
+5. **Compare an independent draft with the published passage.** During development we gave a model the mathematical material, saved its first attempt, then opened the original. In an abstract exercise based on [a paper on heat equations on graphs](https://arxiv.org/abs/1903.02411v2), the model supplied a precise coefficient, a growth definition and a separate count from the appendix. For specialists, we kept the coefficient and left the other two items to the body. [More paired examples](tests/writing-quality.md#pair-1-a-useful-reminder-versus-immediate-duplication).
+
+### Why draft the introduction independently?
+
+Proof notes often explain how to prove a result while leaving the reader to reconstruct why anyone would ask the question. For a full draft, when supported and authorized, three fresh sessions handle the body, literature research and introduction without inheriting the conversation. The researcher checks existing project sources before filling gaps in the history, progress and applications. The introduction writer receives mathematical facts, a section map and literature evidence. The coordinator reconciles the sections and their hypotheses, then writes the abstract. [Full procedure](math-paper-writing/references/exposition-and-structure.md#introduction).
+
+### How we test readability
+
+Writers receive the same mathematics. AI readers compare anonymous first drafts or read in stages and retell the argument with the paper closed. We adapted [ProofRank](https://matharena.ai/proofrank/) pairwise judging to separate conceptual connections from symbolic work. For a shared proof method, we ask which connections readers have to supply themselves.
+
+Both AI readers preferred the skill drafts on three short tasks when judging the whole texts. All three comparisons tied on proofs alone. In one longer trial, both judges found the skill draft easier to follow conceptually and the unaided draft lighter computationally. Those results led us to cut redundant derivations and preserve key motivations. **The effect on human cognitive load remains unmeasured.** [Study design, results and limitations](TESTING.md#readability).
 
 ## Installation
 
@@ -95,6 +130,14 @@ mathematical author, and read the bundled mathematical adaptation.
 Collect at least 20 relevant complete works. Record titles, versions and
 evidence pages; analyze recurring choices and counterexamples, and produce
 five reports. Do not substitute a small-sample profile for this request.
+```
+
+With a single draft and its revision, start with a local comparison.
+
+```text
+Use $math-paper-writing to compare my original and revised introductions.
+Which background moved forward, which explanations disappeared, and which
+hypotheses stayed? Show the passages and try one decision on this new draft.
 ```
 
 ### Five optional author profiles
