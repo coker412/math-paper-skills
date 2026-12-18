@@ -4,45 +4,73 @@
 
 [Install](#installation) · [Usage](#usage) · [Revision examples](examples/04-selected-revisions.md) · [Readability tests](TESTING.md#readability)
 
-**After reading a proof, can you close the paper and explain what the author constructed, why they chose it, and how it solves the problem?**
+**Have you ever checked every line of a proof, closed the paper, and realized you still couldn't explain why the author did any of it?**
 
-We use this question to assess first drafts from `math-paper-writing`. Start with a theorem and proof notes, even if you have no writing samples. The skill helps develop the research context, organize the paper and decide which steps deserve space. For a step you find hard to follow in someone else's paper, use `math-paper-study-guide`.
+We built `math-paper-writing` around a question we want AI to ask on the first draft. **What does the reader know at this line, and what clue are they missing?**
+
+## One calculation, two openings
+
+Both introductions below lead to a proof that $x^n(1-x)$ converges uniformly to zero on $[0,1]$.
+
+**Original**
+
+> In this note we give the following estimate.
+
+**Revision**
+
+> The powers $x^n$ cannot converge uniformly to zero on $[0,1]$, since they equal 1 at the right endpoint. Multiplication by $1-x$ forces the product to vanish there. **What happens just to the left of 1?**
+>
+> The maximum moves towards the endpoint as $n$ grows, but at the maximizing point the factor $1-x$ has already fallen to $1/(n+1)$.
+
+Now, when the proof takes a derivative, you know what you're looking for. The distance from the maximizer to 1 is exactly the size of the factor $1-x$ there.
+
+The [original exercise](tests/writing-quality.md#structural-revision-input) had plenty of explanation. Differentiating, factoring, checking the endpoints and substituting back were all packed into the abstract. The [revision](tests/writing-quality.md#structural-revision-output) gives the answer in a one-sentence abstract and lets the introduction pose the question that makes the calculation worth reading.
+
+**This is what we mean by reducing cognitive load.** Sometimes a reader is missing a sentence. Sometimes they've read two pages and are still guessing which definitions they'll need. Before adding an explanation, ask what it saves the reader from having to guess, look up or reconstruct.
+
+## How can an AI learn that judgment?
+
+### Let it write before it sees the paper
+
+It's easy to admire a beautiful introduction. To find out which choices might help on the next paper, we tried a comparison during development.
+
+1. **Hide the original.** Give the model the problem, results and available proof ingredients. Save its first attempt.
+2. **Open the paper.** Find a decision both writers faced. Who posed the question earlier? Who explained what a construction was for before the calculation? Who spent a page proving a known result?
+3. **Try a new problem.** Give independent writers the same new mathematics, with and without the writing guidance. See whether readers can retell the central idea.
+
+In an abstract exercise based on [a paper about heat equations on graphs](https://arxiv.org/abs/1903.02411v2), the published abstract focused on the relation between the dimensions of two function spaces. The model supplied a more precise coefficient, then added a growth definition and a count from the appendix. **We kept the model's precise coefficient and the published author's sense of what mattered most.**
+
+You can [try the comparison](#writing-dna-learn-writing-methods-from-papers) on your own first and final drafts. One pair is enough to study a particular edit. To find recurring choices across papers, use the bundled [Writing DNA](math-paper-writing/assets/writing-dna-skill/SKILL.md) workflow. The repository also includes profiles of Tao, Evans, Stanley, Mumford and Milnor covering 100 works.
+
+### The proof writer knows too much
+
+After writing thirty pages of proof, you know exactly which lemmas depend on each other. A reader opening the paper may still be wondering why the existing theorem doesn't settle the question.
+
+For a full first draft, [three fresh sessions](math-paper-writing/references/exposition-and-structure.md#introduction) divide the work when supported and authorized. The **body writer** works from the proofs. The **literature researcher** checks the project's existing sources and fills gaps in the history, progress and applications. The **introduction writer** gets the mathematical facts, section map and literature evidence, with no access to the body prose, old introductions or prior feedback. The coordinator checks the sections against each other and writes the abstract last.
+
+### Close the paper and listen to the reader
+
+In one test, AI readers worked through a paper in sections, carrying forward only brief notes of their own choosing. We asked them to retell the argument as if speaking to a colleague who hadn't read it. If a reader remembers the lemmas but can't say what a construction accomplished, the first place to look is where the construction appeared.
+
+We also adapted [ProofRank](https://matharena.ai/proofrank/) pairwise judging to ask two separate questions. **How easy is the argument to follow? How much symbolic work does it take?** In one long proof trial, both judges found the skill draft easier to follow conceptually. Both found the unaided draft lighter computationally.
+
+That result changed the guidance. In [a spectral estimate](tests/writing-quality.md#e28-research-variant--selecting-proof-detail), for instance, we recommend naming the terms that should cancel before introducing the weighted sums. A checked citation can replace a lengthy derivation of a known spectral formula. The key calculation stays on the page for readers to verify.
+
+Both AI readers preferred the skill drafts on three short tasks when judging the whole texts. All three comparisons tied on proofs alone. The [experiment notes](TESTING.md#readability) include those results too. The effect on human cognitive load remains unmeasured.
+
+## Try it on your paper
 
 | Skill | What it does | Entry point |
 | --- | --- | --- |
 | `math-paper-writing` | Draft, revise and review mathematical manuscripts; maintain bilingual consistency; distill reusable writing methods from papers | [Instructions](math-paper-writing/SKILL.md) |
 | `math-paper-study-guide` | Explain difficult proof steps, work through calculations at the reader's level, and produce a whole-paper study PDF with editable source | [Instructions](math-paper-study-guide/SKILL.md) |
 
-## From proof notes to a first draft
-
 ```text
 Use $math-paper-writing to draft a paper from this theorem and proof notes.
 Write for graduate students in a neighboring field. Use the project's existing literature research.
 ```
 
-**An example.** In a spectral estimate, readers may have to expand two weighted sums before they see why the weights were chosen. One sentence before the calculation tells the reader which terms to watch.
-
-> We choose the weights so that the contributions from the first k eigendirections cancel when we subtract the two expressions.
-
-One draft spent several paragraphs deriving a known formula for the bottom of the spectrum on a regular tree. Once the operator normalization is checked, a citation suffices. The next step does deserve a reminder that the eigenvalue equation holds only on the prescribed domain. [See the mathematical details](tests/writing-quality.md#e28-research-variant--selecting-proof-detail).
-
-### Five writing decisions
-
-1. **Protect the mathematics and respect paper conventions.** Keep hypotheses, quantifiers, domains, proof gaps and the author's established notation intact. State the question and answer in the abstract. Develop the history and significance in the introduction. Organize sections around the argument and use numbered statements without automatically naming every lemma.
-2. **Learn from published work and your own revisions.** The bundled [Writing DNA](math-paper-writing/assets/writing-dna-skill/SKILL.md) workflow comes with five author profiles covering 100 works. Study how Tao introduces a construction, or compare your drafts with your final versions to see what you consistently keep, cut or move forward.
-3. **Run three reviews with one request.** The writing skill handles mathematics and structure. When installed separately, [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) and [Humanizer](math-paper-writing/references/humanizer-interface.md) then review unnecessary defenses and formulaic prose, in that order. Check the mathematics again afterward. “For each fixed T” may be essential to the estimate.
-4. **Reduce what readers have to hold in mind.** Make the purpose of the key construction visible early. Introduce a one-use definition near its application. A lemma can lead straight into its proof. Let the argument determine length and ask which inference or backward search each explanation saves.
-5. **Compare an independent draft with the published passage.** During development we gave a model the mathematical material, saved its first attempt, then opened the original. In an abstract exercise based on [a paper on heat equations on graphs](https://arxiv.org/abs/1903.02411v2), the model supplied a precise coefficient, a growth definition and a separate count from the appendix. For specialists, we kept the coefficient and left the other two items to the body. [More paired examples](tests/writing-quality.md#pair-1-a-useful-reminder-versus-immediate-duplication).
-
-### Why draft the introduction independently?
-
-Proof notes often explain how to prove a result while leaving the reader to reconstruct why anyone would ask the question. For a full draft, when supported and authorized, three fresh sessions handle the body, literature research and introduction without inheriting the conversation. The researcher checks existing project sources before filling gaps in the history, progress and applications. The introduction writer receives mathematical facts, a section map and literature evidence. The coordinator reconciles the sections and their hypotheses, then writes the abstract. [Full procedure](math-paper-writing/references/exposition-and-structure.md#introduction).
-
-### How we test readability
-
-Writers receive the same mathematics. AI readers compare anonymous first drafts or read in stages and retell the argument with the paper closed. We adapted [ProofRank](https://matharena.ai/proofrank/) pairwise judging to separate conceptual connections from symbolic work. For a shared proof method, we ask which connections readers have to supply themselves.
-
-Both AI readers preferred the skill drafts on three short tasks when judging the whole texts. All three comparisons tied on proofs alone. In one longer trial, both judges found the skill draft easier to follow conceptually and the unaided draft lighter computationally. Those results led us to cut redundant derivations and preserve key motivations. **The effect on human cognitive load remains unmeasured.** [Study design, results and limitations](TESTING.md#readability).
+**One request runs the workflow.** The writing skill organizes the argument and preserves hypotheses, quantifiers, domains, proof gaps and established notation. Section breaks follow the argument. Statements are numbered without automatically naming every lemma. When installed separately, [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) and [Humanizer](math-paper-writing/references/humanizer-interface.md) then review unnecessary defenses and formulaic prose, in that order. A final check protects the mathematics. “For each fixed T” may be essential to the estimate.
 
 ## Installation
 
