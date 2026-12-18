@@ -42,7 +42,7 @@ For successive edits to the same manuscript, reuse loaded guidance and confirmed
 | Local abstract, introduction, proof exposition or notation work | Corresponding sections of [exposition guidance](references/exposition-and-structure.md); include dependencies and content-selection guidance when reorganizing. For introductions, execute its prose read-back and source reconciliation |
 | TeX edits/builds | Project-preservation and build sections of [LaTeX guidance](references/latex-and-bilingual-writing.md); theorem, bibliography, translation and typography sections only when touched |
 | Figures/captions; submission/referee response; genre/audience change | The applicable [figure](references/figures-tables-and-diagrams.md), [submission](references/submission-and-peer-review.md), or [voice](references/voice-and-genre.md) guidance |
-| Author-profile distillation | Invoke original [Writing DNA](assets/writing-dna-skill/SKILL.md) with [mathematical adaptations](references/style-distillation.md). Standard: twenty complete works and five reports; explicitly chosen provisional profile: three or more works. Never reduce a requested count. Optional [Tao](references/profile-tao.md) and [field profiles](references/field-profiles.md) load only when relevant |
+| Author-profile distillation | Invoke original [Writing DNA](assets/writing-dna-skill/SKILL.md) with [mathematical adaptations](references/style-distillation.md). Standard: twenty complete works and five reports; explicitly chosen provisional profile: three or more works. Never reduce a requested count. Optional [field profiles](references/field-profiles.md) load only when relevant |
 | Learning edition | Use `math-paper-study-guide`, which owns teaching detail |
 
 Budget combined tool output so it arrives intact. Use bounded ranges or the [exact text reader](scripts/read_text.py); for a complete read, continue its `next_start` with the source hash until the end. Character limits are not token limits. After truncation, recover missing ranges, not entire already-read files. An outline or keyword search does not establish full manuscript coverage.
@@ -60,4 +60,4 @@ Deliver the requested prose or edited files and a short note on changes, review 
 
 Execute helpers without loading their implementation: [PDF pages](scripts/pdf_pages.py), [TeX diagnostics](scripts/check_tex_log.py), [bounded text](scripts/read_text.py); use `--help` when needed. Reuse editable or page-labelled source. PDF indexes/search hits are not reading evidence; complete required text/notation/figure inspection. Log scans do not establish build freshness or PDF quality.
 
-Only for maintenance, evaluation or source questions, read [sources](references/sources.md) and [evaluation cases](references/evaluation-suite.md). Benchmark runs and their reports are not steps to repeat during ordinary manuscript work.
+For attribution and source questions, see [sources](references/sources.md).

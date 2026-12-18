@@ -14,7 +14,7 @@ Use the following dimensions to compose a first draft and to diagnose a revision
 | Precision and usability | Notation is manageable, hypotheses and references are findable, and a reader can check or apply the result. |
 | Prose and economy | Sentences have clear subjects and relations, paragraphs develop their point, and length serves the reader. |
 
-These dimensions can conflict. A longer explanation may resolve a genuine obstacle; a shorter version may obscure it. For revisions, name the benefit and cost with locations in both texts; preserve the original when the alternative only sounds different. For first drafts, check whether the artifact actually explains the problem, develops the argument, and supplies its promised content. Word counts, readability formulas, compliance checklists, and model preferences do not establish reader understanding. For structured maintenance tests, see [evaluation-suite.md](evaluation-suite.md).
+These dimensions can conflict. A longer explanation may resolve a genuine obstacle; a shorter version may obscure it. For revisions, name the benefit and cost with locations in both texts; preserve the original when the alternative only sounds different. For first drafts, check whether the artifact actually explains the problem, develops the argument, and supplies its promised content. Word counts, readability formulas, compliance checklists, and model preferences do not establish reader understanding.
 
 ## From results to a first draft
 
@@ -54,7 +54,7 @@ Organize at three connected scales. These are drafting decisions, not three mand
 | Section and proof | What does this part establish, which inputs does it need, and where is its output used? How do construction, estimates, choices and closure fit together? Which technical detour earns a separate lemma? |
 | Paragraph and calculation | What is the immediate goal? Why introduce this object or choose this parameter now? What justifies the next displayed relation, and how does it advance the proof? |
 
-Logical dependence and reading order are different. A theorem may be stated before the lemmas proving it, provided its objects are already introduced; the proof must still receive the inputs it uses. When several premises are jointly necessary, retain that conjunction. A dependency diagram helps with branching, but a short argument needs no graph.
+Logical dependence and reading order are different. A theorem may be stated before the lemmas proving it, provided its objects are already introduced; the proof must still receive the inputs it uses. When several premises are jointly necessary, retain that conjunction. A dependency diagram helps with branching, but a short argument may need no diagram.
 
 Connect the scales: a calculation supplies a proof step, a proof step closes a module, and the module advances a stated result. A list of section titles or lemma numbers does not show these connections. Choose the route for the actual contribution: a classification may start from its invariant, a construction from the object it builds, and an estimate from the quantity it controls. Keep related material together and avoid forcing unrelated results into one slogan.
 
@@ -133,7 +133,7 @@ For a cross-field method, give the necessary correspondence between objects and 
 
 If a sketch suppresses error terms, replaces an object by a model, or temporarily ignores a boundary case, say which simplification is being made and point to the formal statement that restores it. If no such statement is available, preserve the gap. A heuristic should explain the mechanism without being mistaken for the proof. A result for a modified equation or larger class must remain distinct from a result for the original problem.
 
-These are optional exposition tools supported by the [corpus models](author-models.md), not requirements to lengthen every introduction or accepted abstract.
+These are optional exposition tools supported by the [writing examples](profile-applications.md), not requirements to lengthen every introduction or accepted abstract.
 
 ## Examples and abstraction
 

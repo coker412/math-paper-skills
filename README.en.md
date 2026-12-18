@@ -1,6 +1,6 @@
 # Math Paper Skills
 
-[简体中文](README.md) | **English** · [Install](#installation) · [Revision examples](examples/04-selected-revisions.md)
+[简体中文](README.md) | **English** · [Install](#installation) · [Revision examples](math-paper-writing/references/profile-applications.md)
 
 **Help AI write mathematics that readers can follow and check line by line.**
 
@@ -23,7 +23,7 @@ The goal is to **reduce avoidable cognitive load**. A sentence that explains the
 ## What you can use
 
 - **Mathematical editing and language review.** One request covers mathematics, structure and prose. When [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) and [Humanizer](math-paper-writing/references/humanizer-interface.md) are separately installed, the writing skill invokes them in that order to review unnecessary defenses and formulaic prose, then checks the mathematical meaning again.
-- **Writing choices from published papers.** The bundled [Writing DNA](math-paper-writing/assets/writing-dna-skill/SKILL.md) workflow comes with five profiles covering 100 works by Tao, Evans, Stanley, Mumford and Milnor. Draw on examples of how an author frames a question, introduces a construction or organizes a long proof.
+- **Writing choices from published papers.** The bundled [Writing DNA](math-paper-writing/assets/writing-dna-skill/SKILL.md) workflow comes with two profiles covering 40 works by Stanley and Mumford. Draw on examples of how an author frames a question, introduces a construction or organizes a long proof.
 - **Your preferences from paired examples.** Compare an AI draft with a published passage you admire, or supply your own first and final drafts. Which background moved forward? Which calculation survived? A single pair can illuminate a particular edit. Several works can reveal recurring preferences. [See public examples](examples/README.md).
 
 ## Quick start

@@ -14,4 +14,4 @@ The corpus contains 12 sole-authored and 8 collaborative works; the additional p
 
 The larger sample adds an explicit discovery-versus-presentation example and a contrary case for repeatedly re-explaining motivation. Core instructions on useful definitions and returning from reductions already cover much of the common craft.
 
-For targeted borrowing, start with the cognitive framework and relevant source passages. Full-profile drafting reads all five reports and suitable full sources. See the [field profile interface](field-profiles.md) and [application record](profile-applications.md).
+For targeted borrowing, start with the cognitive framework and relevant source passages. Full-profile drafting reads all five reports and suitable full sources. See the [field profile interface](field-profiles.md) and [paired examples](profile-applications.md).

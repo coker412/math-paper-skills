@@ -86,29 +86,15 @@ For maintenance, record the inspected locus, the decision it supports, and the s
 
 **Adaptation boundary:** the upstream broad-corpus workflow asks for at least twenty complete articles, scripted statistics, individual annotations, five to ten visually sampled articles, and five synthesis documents. The mathematical mode keeps those evidence layers for a broad study while allowing smaller samples with narrower claims. Its numerical sampling tiers are workflow choices, not empirically established reliability thresholds. Formula extraction, collaborator attribution and journal layout need separate treatment. No automated imitation score is asserted.
 
-**Paper evidence:** the complete [Tao profile](profile-tao.md) now distributes all five synthesis reports and twenty source records; [author-models.md](author-models.md) records inspected loci and limits for twenty selected Tao papers: eighteen research papers/notes and two surveys. The originating study annotated their structures and visually sampled five works. Selected close reading supports editorial decisions, not exhaustive proof verification. This Tao study had no held-out or independent fidelity test.
-
-**Optional field demonstrations (expanded 2026-11-03):** [field-profiles.md](field-profiles.md) routes Milnor, Evans, Stanley and Mumford profiles. Each now uses twenty distinct complete training works and five synthesis documents: eighty training works and twenty reports in total. Four additional papers were reserved for the earlier three-paper pilot and are excluded from training counts. They have since been read, so they are not fresh blind tests of the expansion. Each work has authors, date/version information, an architecture and inspected loci; each author has five works with complete visual surveying. OCR-aware language diagnostics remain approximate and include no POS-based or punctuation-style claims. The [application record](profile-applications.md) preserves the earlier same-agent checks and constructed revision pairs. Source links and annotations travel with the profiles; downloaded papers, private profiles and maintainer paths do not. The corpus includes explicitly labeled expository research, a survey and published correspondence; the field index states their scope.
-
-**Reason for the cross-field comparator:** Ben Green's [Oxford account of the 2025 I. Martin Isaacs Prize](https://www.maths.ox.ac.uk/node/69941) credits Tao for learning how to structure arguments. This is specific first-party testimony about exposition, not a claim that all mathematicians agree or that a writing prize was awarded to Tao for these twenty papers. Domain relevance and demonstrated decisions matter more than reputation.
-
-| ID | Decision | Direct evidence | Implementation |
-| --- | --- | --- | --- |
-| W16 | Supply a cross-field dictionary and the route back | Tao: Heisenberg embedding pp. 3–5; adelic multipliers pp. 1–2, 9; regularity reformulation pp. 9–10 | Exposition → transfer arguments |
-| W17 | Declare what a heuristic suppresses and where rigor is restored | Tao: Collatz heuristic and following proposition; Kneser p. 4; high-dimensional wave systems pp. 3–4 | Exposition → informal overviews |
-| W18 | Scale profile claims to independent evidence and explicit preferences | Six-layer upstream workflow plus the researcher's explicit request for small-corpus and self-writing support | Distillation → sampling, attribution and maintenance; evaluation E16–E21 |
-
-These additions refine W05/W14 and existing proof-thread guidance. Fixed abstract lengths, mandatory method sentences, copied stylistic signatures, mathematical verification claims and publisher typography were deliberately not promoted.
+See [field profiles](field-profiles.md) for the selected works, their scope and [paired examples](profile-applications.md).
 
 ## Direct mathematical writing and correction evidence
 
-**Source:** [Kiterlin/anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing/blob/main/skill/anti-defensive-writing/SKILL.md), inspected 2026-11-02: Core Rule, Preserve Necessary Precision, Rewrite Procedure, Writing Principles, and the additional rules on unfavorable results, review comments and example use. The [MIT notice](../licenses/anti-defensive-MIT.txt) is retained with the [mathematical calling interface](anti-defensive-interface.md). At the researcher’s request, the original skill is now called directly; the interface only specifies mathematical integration, loading and semantic checks.
+**Source:** [Kiterlin/anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing/blob/main/skill/anti-defensive-writing/SKILL.md), inspected 2026-11-02: Core Rule, Preserve Necessary Precision, Rewrite Procedure, Writing Principles, and the additional rules on unfavorable results, review comments and example use. The [MIT notice](../licenses/anti-defensive-MIT.txt) is retained with the [mathematical calling interface](anti-defensive-interface.md).
 
 **Decision W19:** state the supported contribution directly, classify qualifications by their informational function, and replace redundant negative framing with the exact positive scope. Implemented at the drafting entrypoint, abstract/introduction guidance and anti-defensive interface. The mathematical adaptation keeps essential conditions in standalone claims and preserves informative counterexamples; it does not import a mandatory experimental-paper structure or generic Limitations section.
 
-**Decision W20:** maintain symmetry between preventing overclaiming and preventing unwarranted weakening of established results. Keep verification history in internal records and required status notices at their prescribed locations. Implemented in mathematical integrity, delivery checks and E22–E24. These are writing decisions; the underlying evidence/approval gates are unchanged.
-
-A maintainer review identified an unconditional limitations prompt and an asymmetry between preventing overclaiming and stating supported contributions directly. E22–E24 exercise the revised choices. Whether any one instruction caused a manuscript's defensive prose requires behavioral evidence. Revision pairs are supported as correction evidence; only actual researcher acceptance establishes a personal preference.
+**Decision W20:** maintain symmetry between preventing overclaiming and preventing unwarranted weakening of established results. Keep verification history in internal records and required status notices at their prescribed locations.
 
 ## Current publication guidance (venue policies)
 
@@ -124,7 +110,7 @@ These are institutional policies and practical guidance, not models of an indivi
 
 ### 2026-11-04 exposition-quality maintenance
 
-The quality dimensions in `exposition-and-structure.md` are a working synthesis for editing, not a validated scale or a claimed consensus ranking. Mathematical fidelity remains a prerequisite. The source principles already present were made actionable through original/revised comparisons in E25–E30; the borrowed projects below were inspected, not installed or executed.
+The quality dimensions in `exposition-and-structure.md` are a working synthesis for editing, not a validated scale or a claimed consensus ranking. Mathematical fidelity remains a prerequisite.
 
 Additional targeted reading:
 
@@ -154,7 +140,7 @@ The identifiers below are maintenance handles. They map source-derived decisions
 | W05 | Expose the hard proof step | Halmos Section 10; Serre "On Proofs" | `mathematical-integrity.md` → "Proof audit and exposition" |
 | W06 | Make the exact contribution visible without hype | Tao writing index; Halmos Sections 3 and 10 | `exposition-and-structure.md` → "Title and abstract" and "Introduction" |
 | W07 | Use examples before abstraction only when they build the needed model | Gowers main post | `exposition-and-structure.md` → "Examples and abstraction" |
-| W08 | Use concrete counterexamples when auditing prose | Conrad Sections 1--7; Knuth manuscript examples | `evaluation-suite.md` → E02--E04 |
+| W08 | Use concrete counterexamples when auditing prose | Conrad Sections 1--7; Knuth manuscript examples | `mathematical-integrity.md` |
 | W09 | Treat visuals and tables as mathematical exposition | Knuth Lectures 18--19; Higham table guidance | `figures-tables-and-diagrams.md` |
 | W10 | Treat writing as a workflow extending through publication | Higham third-edition record; Knuth Lectures 15--17 | `submission-and-peer-review.md`; `latex-and-bilingual-writing.md` |
 | W11 | Answer referee reports completely, precisely, and respectfully | APS response guidance; Knuth Lectures 15--17 | `submission-and-peer-review.md` → "Decision letter and response ledger" and "Point-by-point response" |
@@ -182,14 +168,4 @@ Serre and Knuth object to symbol-heavy writing that makes readers reconstruct gr
 
 ## Functional explanation check (2026-11-04)
 
-Decision F01, implemented in [the anti-defensive interface](anti-defensive-interface.md#check-function-before-editing): judge mathematical content and reader guidance separately before deleting a reminder or explanation. Targeted sources inspected: [mathematical-academic-writing's functional audit](https://github.com/JiahaoLi-creator/mathematical-academic-writing/blob/main/references/anti_defensive_audit.md), especially mathematical negation protection, warning signals and ordinary discourse devices; [math-prose's workflow](https://github.com/TianhuaGao/math-prose/blob/main/SKILL.md), especially semantic action and justified repetition; and [the mathematics-paper guide's §2](https://github.com/haruhisa-enomoto/math-paper-skills/blob/main/skills/write-research-paper/references/paper-writing.md), on useful scope statements. These are targeted conceptual comparisons, not imported skill dependencies or independent efficacy evidence. Do not adopt blanket deletion of recapitulation or advance summaries: useful proof orientation and teaching repetition remain audience-dependent. The paired E33 follow-up exercises this boundary.
-
-## Execution and evaluation sources (2026-11-04)
-
-Decision X01: replace the long completion reminder with a short executable sequence and concrete coverage/outcome evidence; reuse existing records instead of adding a mandatory workflow file. Sources inspected: [Agent Skills authoring guidance](https://agentskills.io/skill-creation/best-practices), sections on real execution, moderate detail, control and validation loops; [OpenAI's skill eval guide](https://developers.openai.com/blog/eval-skills), sections 1 and 5–8, on separate goals, traces and artifact checks. Targets: `SKILL.md` execution steps and `delivery-checks.md`. Skill instructions and self-reported evidence are not runtime enforcement.
-
-Decision X02: separate process coverage, mathematical fidelity and editorial value, and test successful retention as well as necessary revision. Sources inspected: [Anthropic's agent eval guide](https://www.anthropic.com/research/demystifying-evals-for-ai-agents), outcome/trace definitions, repeated trials, balanced tasks, graders and transcript inspection; [Agent Skills evaluation guide](https://agentskills.io/skill-creation/evaluating-skills), fresh contexts, baseline runs and evidence-backed grading; [Anthropic's skill-creator update](https://claude.com/resources/articles/improving-skill-creator-test-measure-and-refine-agent-skills), workflow fidelity versus capability uplift and blinded comparisons. Target: E33 execution follow-up. These sources motivate the design; they do not validate this mathematical skill or authorize extra model runs.
-
-## Maintenance rule
-
-When adding a source, read the original text far enough to establish context, record a stable link, inspected locus, limitations, decision ID, and implementation target. Add only principles that change concrete writing decisions. Do not accumulate quotations, prestige lists, or generic advice. Recheck time-sensitive publication policies at the point of use and update the inspection date when their role in the skill changes.
+Decision F01, implemented in [the anti-defensive interface](anti-defensive-interface.md#check-function-before-editing): judge mathematical content and reader guidance separately before deleting a reminder or explanation. Targeted sources inspected: [mathematical-academic-writing's functional audit](https://github.com/JiahaoLi-creator/mathematical-academic-writing/blob/main/references/anti_defensive_audit.md), especially mathematical negation protection, warning signals and ordinary discourse devices; [math-prose's workflow](https://github.com/TianhuaGao/math-prose/blob/main/SKILL.md), especially semantic action and justified repetition; and [the mathematics-paper guide's §2](https://github.com/haruhisa-enomoto/math-paper-skills/blob/main/skills/write-research-paper/references/paper-writing.md), on useful scope statements. These are targeted conceptual comparisons, not imported skill dependencies or independent efficacy evidence. Do not adopt blanket deletion of recapitulation or advance summaries: useful proof orientation and teaching repetition remain audience-dependent.

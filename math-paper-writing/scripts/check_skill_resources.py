@@ -13,7 +13,6 @@ from pathlib import Path
 
 LINK_RE = re.compile(r"\[[^\]]+\]\(([^)]+)\)")
 TODO_RE = re.compile(r"^\s*\[TODO:[^\n]*\]\s*$", re.MULTILINE)
-CASE_RE = re.compile(r"^## (E\d{2})\s+—", re.MULTILINE)
 
 
 def markdown_links(path: Path) -> list[str]:
@@ -77,28 +76,6 @@ def main(skill_root: Path) -> int:
         if reference.resolve() not in reachable:
             failures.append(f"unrouted reference: {reference}")
 
-    evaluation = references / "evaluation-suite.md"
-    if evaluation.is_file():
-        evaluation_text = evaluation.read_text(encoding="utf-8")
-        cases = CASE_RE.findall(evaluation_text)
-        # E01–E24: inherited; E25–E33: exposition, drafting and skill handoffs.
-        expected = [f"E{number:02d}" for number in range(1, 34)]
-        if cases != expected:
-            failures.append(f"evaluation cases are incomplete or unordered: {cases}")
-        for case in expected:
-            section_match = re.search(
-                rf"^## {case}\s+—.*?(?=^## E\d{{2}}\s+—|^## Release gate|\Z)",
-                evaluation_text,
-                re.MULTILINE | re.DOTALL,
-            )
-            section = section_match.group(0) if section_match else ""
-            if "**Required behavior:**" not in section:
-                failures.append(f"{case} lacks required behavior")
-            if not any(
-                marker in section for marker in ("**Hard failure:**", "**Soft failure:**", "**Failure:**")
-            ):
-                failures.append(f"{case} lacks a failure criterion")
-
     if not ui.is_file():
         failures.append("agents/openai.yaml is missing")
     else:
@@ -117,7 +94,7 @@ def main(skill_root: Path) -> int:
 
     print(
         f"Skill resource checks passed: {len(markdown_files)} Markdown files, "
-        "all references routed, 33 evaluation case definitions complete (not behavioral passes)."
+        "all references routed."
     )
     return 0
 

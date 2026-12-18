@@ -1,6 +1,6 @@
 # Math Paper Skills
 
-**简体中文** | [English](README.en.md) · [安装](#安装) · [改写对照](examples/04-selected-revisions.md)
+**简体中文** | [English](README.en.md) · [安装](#安装) · [改写对照](math-paper-writing/references/profile-applications.md)
 
 **让 AI 把数学写成一篇读者能跟得上、也能逐步核查的论文。**
 
@@ -23,7 +23,7 @@
 ## 哪些能力可以直接用
 
 - **数学写作与语言审读。** 一次调用即可处理数学内容、论文结构和语言。另行安装 [anti-defensive-writing](https://github.com/Kiterlin/anti-defensive-writing) 和 [Humanizer](math-paper-writing/references/humanizer-interface.md) 后，写作技能会依次调用两者，检查多余的辩解和生硬的套话，再核对数学含义。
-- **学习优秀论文的写作选择。** 内置 [Writing DNA](math-paper-writing/assets/writing-dna-skill/SKILL.md)，提供 Tao、Evans、Stanley、Mumford、Milnor 五组作者分析，覆盖 100 篇作品。可以针对当前任务参考某位作者怎样提出问题、引出构造或组织长证明。
+- **学习优秀论文的写作选择。** 内置 [Writing DNA](math-paper-writing/assets/writing-dna-skill/SKILL.md)，提供 Stanley 和 Mumford 两组作者分析，覆盖 40 篇作品。可以针对当前任务参考某位作者怎样提出问题、引出构造或组织长证明。
 - **从对照中学习你的偏好。** 可以把 AI 初稿和选定的优秀原文放在一起比较，也可以提供自己的初稿与定稿。哪段背景被前移了？哪一步计算被保留了？一对稿件就能分析一次具体选择，多篇作品可以用来提炼个人写作习惯。[查看公开对照样例](examples/README.md)
 
 ## 快速使用
@@ -64,7 +64,7 @@ math-paper-writing 和 math-paper-study-guide。
 
 [数学写作风格蒸馏](math-paper-writing/references/style-distillation.md)的标准模式使用至少 20 篇完整、去重的作品。也可以明确选择 3 篇起的小样本模式，获得暂定画像。1–2 篇适合局部分析。个人稿件请保留在自己的工作目录。
 
-[五组作者分析](math-paper-writing/references/field-profiles.md) · [公开样例](examples/README.md) · [工具说明](#可选工具) · [来源与许可](math-paper-writing/references/sources.md)
+[作者分析](math-paper-writing/references/field-profiles.md) · [公开样例](examples/README.md) · [工具说明](#可选工具) · [来源与许可](math-paper-writing/references/sources.md)
 
 ## 可选工具
 
